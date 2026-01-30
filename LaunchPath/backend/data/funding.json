@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Seed Innovation Fund",
+    "type": "Equity",
+    "ticket": "₹25L - ₹1Cr",
+    "focus": "SaaS, DevTools, vertical software"
+  },
+  {
+    "name": "Impact Growth Fund",
+    "type": "Equity + Grant",
+    "ticket": "₹50L - ₹2Cr",
+    "focus": "Climate, agriculture, healthcare"
+  },
+  {
+    "name": "Operator Angel Network",
+    "type": "Angel syndicate",
+    "ticket": "₹10L - ₹50L",
+    "focus": "Operator-led early-stage investments"
+  }
+]
+
+

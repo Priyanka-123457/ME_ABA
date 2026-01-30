@@ -1,0 +1,106 @@
+@import "./tokens.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes highlight-flash {
+  0%, 100% {
+    background-color: transparent;
+  }
+  50% {
+    background-color: rgba(255, 235, 59, 0.4);
+  }
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--lp-font-family);
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-[#f7fafc] text-neutral-900 antialiased;
+  }
+
+  a {
+    @apply text-[#0ea5e9] hover:text-[#0369a1] transition-colors;
+  }
+}
+
+@layer components {
+  .container {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .card {
+    @apply rounded-lg border border-gray-200 bg-white shadow-sm hover:shadow-lg transition-all duration-200;
+  }
+
+  .card-elevated {
+    @apply rounded-2xl border-0 bg-white shadow-md hover:shadow-xl transition-all duration-200;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply btn bg-[#0ea5e9] text-white hover:bg-[#0369a1] focus:ring-[#0ea5e9];
+  }
+
+  .btn-secondary {
+    @apply btn bg-gray-200 text-gray-900 hover:bg-gray-300 focus:ring-gray-400;
+  }
+
+  .btn-ghost {
+    @apply btn text-gray-700 hover:bg-gray-100 focus:ring-gray-300;
+  }
+
+  .input {
+    @apply w-full px-4 py-2 rounded-lg border border-gray-300 bg-white text-gray-900 placeholder-gray-500 transition-colors focus:border-[#0ea5e9] focus:ring-2 focus:ring-[#0ea5e9] focus:ring-offset-0 outline-none;
+  }
+
+  .input-error {
+    @apply border-red-500 focus:border-red-500 focus:ring-red-500;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-gray-900 mb-2;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .badge-primary {
+    @apply badge bg-blue-100 text-[#0369a1];
+  }
+
+  .badge-success {
+    @apply badge bg-green-100 text-green-700;
+  }
+
+  .badge-neutral {
+    @apply badge bg-gray-100 text-gray-700;
+  }
+
+  .highlight-flash {
+    animation: highlight-flash 2s ease-in-out;
+  }
+}
+
+.lp-container {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.lp-card {
+  @apply rounded-lg border border-neutral-200 bg-white shadow-sm hover:shadow-md transition-shadow;
+}
+
+.lp-section {
+  @apply py-8 sm:py-10 lg:py-12;
+}
+
+

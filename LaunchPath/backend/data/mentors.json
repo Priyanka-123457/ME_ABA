@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Anita Rao",
+    "expertise": "SaaS, B2B sales",
+    "location": "Bengaluru",
+    "stage": "Seed to Series A",
+    "summary": "Helps early teams build repeatable outbound and sales processes."
+  },
+  {
+    "name": "Rahul Mehta",
+    "expertise": "Fintech, compliance",
+    "location": "Mumbai",
+    "stage": "Pre-seed to Seed",
+    "summary": "Advises on regulatory readiness and disciplined risk management."
+  },
+  {
+    "name": "Priya Sharma",
+    "expertise": "Product management",
+    "location": "Remote",
+    "stage": "MVP to Product-market fit",
+    "summary": "Supports teams with structured discovery, roadmaps, and metrics."
+  }
+]
+
+
